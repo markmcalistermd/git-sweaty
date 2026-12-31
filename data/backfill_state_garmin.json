@@ -10,9 +10,9 @@
   },
   "after": 1483228800,
   "completed": true,
-  "last_run_utc": "2026-07-01T21:15:10.231634+00:00",
-  "newest_seen_ts": 1777234204,
-  "next_before": null,
+  "last_run_utc": "2026-12-31T15:05:12.755185+00:00",
+  "newest_seen_ts": 1798662591,
+  "next_offset": null,
   "oldest_seen_ts": 1483305295,
   "rate_limited": false
 }
