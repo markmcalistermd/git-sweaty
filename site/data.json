@@ -29366,6 +29366,15 @@
       "type": "Run",
       "url": "https://connect.garmin.com/modern/activity/25560151488",
       "year": 2026
+    },
+    {
+      "date": "2027-01-01",
+      "hour": 15,
+      "name": "Greenville Running",
+      "subtype": "running",
+      "type": "Run",
+      "url": "https://connect.garmin.com/modern/activity/25580594745",
+      "year": 2027
     }
   ],
   "aggregates": {
@@ -57701,10 +57710,23 @@
           "moving_time": 3130.0
         }
       }
+    },
+    "2027": {
+      "Run": {
+        "2027-01-01": {
+          "activity_ids": [
+            "25580594745"
+          ],
+          "count": 1,
+          "distance": 4864.7998046875,
+          "elevation_gain": 29.150000005960464,
+          "moving_time": 1355.4110107421875
+        }
+      }
     }
   },
   "garmin_profile_url": "https://connect.garmin.com/modern/profile/69735e21-3bfb-4f27-84c2-8f136cd9f0cc",
-  "generated_at": "2026-12-31T21:25:36.640372+00:00",
+  "generated_at": "2027-01-01T21:42:42.196047+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://connect.garmin.com/modern/profile/69735e21-3bfb-4f27-84c2-8f136cd9f0cc",
   "repo": "markmcalistermd/git-sweaty",
@@ -57783,6 +57805,7 @@
     2023,
     2024,
     2025,
-    2026
+    2026,
+    2027
   ]
 }

@@ -42417,5 +42417,18 @@
     "start_date_local": "2026-12-30T15:29:51",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2027-01-01",
+    "distance": 4864.7998046875,
+    "elevation_gain": 29.150000005960464,
+    "id": "25580594745",
+    "moving_time": 1355.4110107421875,
+    "name": "Greenville Running",
+    "raw_activity_type": "running",
+    "raw_type": "running",
+    "start_date_local": "2027-01-01T15:08:16",
+    "type": "Run",
+    "year": 2027
   }
 ]
